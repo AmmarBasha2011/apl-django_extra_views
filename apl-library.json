@@ -1,20 +1,20 @@
 {
-  "name": "django_extra_views",
-  "package": "django-extra-views",
-  "version": "1.0.0",
-  "title": "مكتبة django_extra_views — مكتبة extra_views للغة APL للغة APL",
-  "description": "مكتبة extra_views للغة APL. كلمات عربية للغة APL تلف حزمة extra_views.",
-  "entry": "django_extra_views_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-extra-views"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_extra_views"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_extra_views"
+ "name": "django_extra_views",
+ "package": "django-extra-views",
+ "version": "1.0.0",
+ "title": "مكتبة django_extra_views للغة APL",
+ "description": "مكتبة extra_views للغة APL. كلمات عربية للغة APL تلف حزمة extra_views.",
+ "entry": "django_extra_views_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-extra-views"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_extra_views"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_extra_views"
 }
