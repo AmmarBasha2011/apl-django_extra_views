@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_extra_views للغة APL
 
 مكتبة extra_views للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `extra_views`.
